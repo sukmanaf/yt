@@ -1,0 +1,371 @@
+{
+  "categories": [
+    {
+      "id": "doraemon",
+      "name": "Doraemon",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dA/maxresdefault.jpg",
+      "description": "Petualangan Doraemon dan Nobita yang seru",
+      "order": 1,
+      "videos": [
+        {
+          "id": "doraemon_ep1",
+          "youtubeId": "tT6QEYL2HXI",
+          "title": "Doraemon - Episode 1: Nobita dan Mesin Waktu",
+          "description": "Nobita menemukan mesin waktu di laci Doraemon dan melakukan petualangan seru ke masa depan",
+          "thumbnail": "https://img.youtube.com/vi/tT6QEYL2HXI/maxresdefault.jpg",
+          "duration": 780,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-15",
+          "isFavorite": false
+        },
+        {
+          "id": "doraemon_ep2",
+          "youtubeId": "f9NNm27NDNM",
+          "title": "Doraemon - Episode 2: Kantong Ajaib Doraemon",
+          "description": "Doraemon mengeluarkan berbagai alat ajaib dari kantong magisnya untuk membantu Nobita",
+          "thumbnail": "https://img.youtube.com/vi/f9NNm27NDNM/maxresdefault.jpg",
+          "duration": 840,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-22",
+          "isFavorite": false
+        },
+        {
+          "id": "doraemon_ep3",
+          "youtubeId": "8jPT8RoM7Ds",
+          "title": "Doraemon - Episode 3: Baling-baling Bambu",
+          "description": "Nobita dan Doraemon terbang dengan baling-baling bambu mengelilingi kota",
+          "thumbnail": "https://img.youtube.com/vi/8jPT8RoM7Ds/maxresdefault.jpg",
+          "duration": 720,
+          "quality": "HD",
+          "episodeNumber": 3,
+          "releaseDate": "2024-01-29",
+          "isFavorite": false
+        },
+        {
+          "id": "doraemon_ep4",
+          "youtubeId": "kJQP7kiw5Fk",
+          "title": "Doraemon - Episode 4: Pintu Kemana Saja",
+          "description": "Doraemon membawa Nobita mengunjungi tempat-tempat menakjubkan dengan Pintu Kemana Saja",
+          "thumbnail": "https://img.youtube.com/vi/kJQP7kiw5Fk/maxresdefault.jpg",
+          "duration": 930,
+          "quality": "HD",
+          "episodeNumber": 4,
+          "releaseDate": "2024-02-05",
+          "isFavorite": false
+        },
+        {
+          "id": "doraemon_ep5",
+          "youtubeId": "2vjPBrBU-TM",
+          "title": "Doraemon - Episode 5: Senter Pengecil",
+          "description": "Dengan senter pengecil, Doraemon mengecilkan Nobita dan teman-temannya untuk petualangan mini",
+          "thumbnail": "https://img.youtube.com/vi/2vjPBrBU-TM/maxresdefault.jpg",
+          "duration": 810,
+          "quality": "HD",
+          "episodeNumber": 5,
+          "releaseDate": "2024-02-12",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "upin_ipin",
+      "name": "Upin & Ipin",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dB/maxresdefault.jpg",
+      "description": "Kisah kembar Upin dan Ipin di Kampung Durian Runtuh",
+      "order": 2,
+      "videos": [
+        {
+          "id": "upin_ep1",
+          "youtubeId": "9bZkp7q19f0",
+          "title": "Upin & Ipin - Episode 1: Hari Pertama Sekolah",
+          "description": "Upin dan Ipin sangat bersemangat di hari pertama mereka masuk tadika",
+          "thumbnail": "https://img.youtube.com/vi/9bZkp7q19f0/maxresdefault.jpg",
+          "duration": 1200,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-10",
+          "isFavorite": false
+        },
+        {
+          "id": "upin_ep2",
+          "youtubeId": "dQw4w9WgXcQ",
+          "title": "Upin & Ipin - Episode 2: Kenali Jiran",
+          "description": "Upin dan Ipin berkenalan dengan jiran-jiran baru di Kampung Durian Runtuh",
+          "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+          "duration": 1080,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-17",
+          "isFavorite": false
+        },
+        {
+          "id": "upin_ep3",
+          "youtubeId": "jNQXAC9IVRw",
+          "title": "Upin & Ipin - Episode 3: Durian Runtuh",
+          "description": "Upin dan Ipin membantu Tok Aji memanen durian di kebun belakang rumah",
+          "thumbnail": "https://img.youtube.com/vi/jNQXAC9IVRw/maxresdefault.jpg",
+          "duration": 960,
+          "quality": "HD",
+          "episodeNumber": 3,
+          "releaseDate": "2024-01-24",
+          "isFavorite": false
+        },
+        {
+          "id": "upin_ep4",
+          "youtubeId": "L_jWHffIx5E",
+          "title": "Upin & Ipin - Episode 4: Geng Berteman",
+          "description": "Upin dan Ipin membentuk geng bersama Fizi, Ehsan, Mail, dan Jarjit",
+          "thumbnail": "https://img.youtube.com/vi/L_jWHffIx5E/maxresdefault.jpg",
+          "duration": 1140,
+          "quality": "HD",
+          "episodeNumber": 4,
+          "releaseDate": "2024-01-31",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "spongebob",
+      "name": "SpongeBob",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dC/maxresdefault.jpg",
+      "description": "Petualangan SpongeBob dan Patrick di Bikini Bottom",
+      "order": 3,
+      "videos": [
+        {
+          "id": "sponge_ep1",
+          "youtubeId": "3tmd-ClpJxA",
+          "title": "SpongeBob - Episode 1: Help Wanted",
+          "description": "SpongeBob melamar pekerjaan di Krusty Krab milik Mr. Krabs",
+          "thumbnail": "https://img.youtube.com/vi/3tmd-ClpJxA/maxresdefault.jpg",
+          "duration": 660,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-08",
+          "isFavorite": false
+        },
+        {
+          "id": "sponge_ep2",
+          "youtubeId": "ZZ5LpwO-An4",
+          "title": "SpongeBob - Episode 2: Bubbles",
+          "description": "SpongeBob membuat gelembung sabun raksasa yang menghancurkan kota",
+          "thumbnail": "https://img.youtube.com/vi/ZZ5LpwO-An4/maxresdefault.jpg",
+          "duration": 720,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-15",
+          "isFavorite": false
+        },
+        {
+          "id": "sponge_ep3",
+          "youtubeId": "fRh_vgS2dFE",
+          "title": "SpongeBob - Episode 3: Sandy Squirrel",
+          "description": "SpongeBob bertemu Sandy, tupai dari Texas yang tinggal di dalam kubah di bawah laut",
+          "thumbnail": "https://img.youtube.com/vi/fRh_vgS2dFE/maxresdefault.jpg",
+          "duration": 690,
+          "quality": "HD",
+          "episodeNumber": 3,
+          "releaseDate": "2024-01-22",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "boboiboy",
+      "name": "BoBoiBoy",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dD/maxresdefault.jpg",
+      "description": "Superhero cilik BoBoiBoy melawan musuh di Rintis Island",
+      "order": 4,
+      "videos": [
+        {
+          "id": "boboiboy_ep1",
+          "youtubeId": "7wtfhZwyrcc",
+          "title": "BoBoiBoy - Episode 1: Kekuatan Petir",
+          "description": "BoBoiBoy mendapatkan kekuatan elemen petir untuk melawan Adu Du",
+          "thumbnail": "https://img.youtube.com/vi/7wtfhZwyrcc/maxresdefault.jpg",
+          "duration": 1320,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-05",
+          "isFavorite": false
+        },
+        {
+          "id": "boboiboy_ep2",
+          "youtubeId": "o6wtDPVkKqI",
+          "title": "BoBoiBoy - Episode 2: Tiga Pecahan",
+          "description": "BoBoiBoy terpecah menjadi tiga - Api, Angin, dan Tanah untuk melawan musuh",
+          "thumbnail": "https://img.youtube.com/vi/o6wtDPVkKqI/maxresdefault.jpg",
+          "duration": 1380,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-12",
+          "isFavorite": false
+        },
+        {
+          "id": "boboiboy_ep3",
+          "youtubeId": "DLzxrzFCyOs",
+          "title": "BoBoiBoy - Episode 3: Kekuatan Air",
+          "description": "BoBoiBoy mendapatkan kekuatan elemen air yang membuatnya bisa mengendalikan air",
+          "thumbnail": "https://img.youtube.com/vi/DLzxrzFCyOs/maxresdefault.jpg",
+          "duration": 1260,
+          "quality": "HD",
+          "episodeNumber": 3,
+          "releaseDate": "2024-01-19",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "ejen_ali",
+      "name": "Ejen Ali",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dE/maxresdefault.jpg",
+      "description": "Ejen Ali, agen cilik yang melindungi dunia dari ancaman",
+      "order": 5,
+      "videos": [
+        {
+          "id": "ejen_ep1",
+          "youtubeId": "hT_nvWreIhg",
+          "title": "Ejen Ali - Episode 1: Permulaan",
+          "description": "Ali secara tidak sengaja mengaktifkan MATA, sebuah AI yang mengubah hidupnya menjadi seorang ejen",
+          "thumbnail": "https://img.youtube.com/vi/hT_nvWreIhg/maxresdefault.jpg",
+          "duration": 1500,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-06",
+          "isFavorite": false
+        },
+        {
+          "id": "ejen_ep2",
+          "youtubeId": "0e3GPea1Tyg",
+          "title": "Ejen Ali - Episode 2: Misi Pertama",
+          "description": "Ali menjalani misi pertamanya sebagai ejen PROM dengan bantuan MATA",
+          "thumbnail": "https://img.youtube.com/vi/0e3GPea1Tyg/maxresdefault.jpg",
+          "duration": 1440,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-13",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "adit_sopo_jarwo",
+      "name": "Adit Sopo Jarwo",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dF/maxresdefault.jpg",
+      "description": "Kisah seru Adit dan teman-teman di kampung yang penuh nilai kebaikan",
+      "order": 6,
+      "videos": [
+        {
+          "id": "adit_ep1",
+          "youtubeId": "qYt_1fGnQfg",
+          "title": "Adit Sopo Jarwo - Episode 1: Bola Kampung",
+          "description": "Adit dan teman-teman belajar arti kerja sama melalui pertandingan bola kampung",
+          "thumbnail": "https://img.youtube.com/vi/qYt_1fGnQfg/maxresdefault.jpg",
+          "duration": 1020,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-07",
+          "isFavorite": false
+        },
+        {
+          "id": "adit_ep2",
+          "youtubeId": "T3N3Yn4FVHQ",
+          "title": "Adit Sopo Jarwo - Episode 2: Tolong Menolong",
+          "description": "Adit mengajarkan pentingnya tolong-menolong kepada Sopo dan Jarwo",
+          "thumbnail": "https://img.youtube.com/vi/T3N3Yn4FVHQ/maxresdefault.jpg",
+          "duration": 1080,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-14",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "omar_hana",
+      "name": "Omar & Hana",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dG/maxresdefault.jpg",
+      "description": "Lagu-lagu Islam yang menyenangkan bersama Omar dan Hana",
+      "order": 7,
+      "videos": [
+        {
+          "id": "omar_ep1",
+          "youtubeId": "4E2FEiNS8VA",
+          "title": "Omar & Hana - Alif Ba Ta",
+          "description": "Omar dan Hana belajar huruf hijaiyah dengan cara yang menyenangkan",
+          "thumbnail": "https://img.youtube.com/vi/4E2FEiNS8VA/maxresdefault.jpg",
+          "duration": 360,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-03",
+          "isFavorite": false
+        },
+        {
+          "id": "omar_ep2",
+          "youtubeId": "YQHsXMglC9A",
+          "title": "Omar & Hana - Assalamualaikum",
+          "description": "Omar dan Hana belajar mengucapkan salam dengan penuh semangat",
+          "thumbnail": "https://img.youtube.com/vi/YQHsXMglC9A/maxresdefault.jpg",
+          "duration": 300,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-10",
+          "isFavorite": false
+        }
+      ]
+    },
+    {
+      "id": "nussa_rara",
+      "name": "Nussa & Rara",
+      "thumbnail": "https://img.youtube.com/vi/PLQGWJQv7dH/maxresdefault.jpg",
+      "description": "Animasi anak Muslim Indonesia yang penuh nilai-nilai islami",
+      "order": 8,
+      "videos": [
+        {
+          "id": "nussa_ep1",
+          "youtubeId": "qkZ7FXRFMB4",
+          "title": "Nussa & Rara - Episode 1: Senyum Itu Sedekah",
+          "description": "Nussa mengajarkan Rara bahwa senyum kepada sesama adalah bentuk sedekah",
+          "thumbnail": "https://img.youtube.com/vi/qkZ7FXRFMB4/maxresdefault.jpg",
+          "duration": 480,
+          "quality": "HD",
+          "episodeNumber": 1,
+          "releaseDate": "2024-01-04",
+          "isFavorite": false
+        },
+        {
+          "id": "nussa_ep2",
+          "youtubeId": "HkbOKfGAMfw",
+          "title": "Nussa & Rara - Episode 2: Jangan Marah",
+          "description": "Nussa belajar cara menahan amarah dengan cara yang diajarkan Nabi Muhammad SAW",
+          "thumbnail": "https://img.youtube.com/vi/HkbOKfGAMfw/maxresdefault.jpg",
+          "duration": 510,
+          "quality": "HD",
+          "episodeNumber": 2,
+          "releaseDate": "2024-01-11",
+          "isFavorite": false
+        },
+        {
+          "id": "nussa_ep3",
+          "youtubeId": "cxRXnbPcGnM",
+          "title": "Nussa & Rara - Episode 3: Sholat Itu Wajib",
+          "description": "Nussa mengingatkan Rara pentingnya mendirikan sholat tepat waktu",
+          "thumbnail": "https://img.youtube.com/vi/cxRXnbPcGnM/maxresdefault.jpg",
+          "duration": 540,
+          "quality": "HD",
+          "episodeNumber": 3,
+          "releaseDate": "2024-01-18",
+          "isFavorite": false
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "defaultQuality": "auto",
+    "autoPlayNext": true,
+    "language": "id",
+    "parentalLock": false,
+    "youtubeApiKey": ""
+  }
+}
